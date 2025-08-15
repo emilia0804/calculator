@@ -1,0 +1,84 @@
+*,
+*::after,
+*::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3f4e40;
+    font-family: cursive;
+
+}
+.container{
+    background-color: #4f4f51;
+    border-radius: 30px;
+    width: 400px;
+    height: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.displayContainer{
+    background-color: #c9cacc;
+    height: 100px;
+    margin:50px 20px 0px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.displayContainer .result{
+    margin-right: 20px;
+    font-size: large;
+    font-weight: bold;
+}
+
+.numbersContainer{
+    height: 500px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;  
+}
+
+.row{
+    display: flex;
+    gap: 5px;
+}
+
+.row .equalButton{
+    flex: 2;
+    border-radius: 10px 30px;
+}
+
+.acButton,
+.delButton,
+.remainderButton{
+    background-color:#808080 ;
+}
+
+.divisionButton,
+.multiplyButton,
+.minusButton,
+.plusButton,
+.equalButton{
+    background-color:#9ca089 ;
+}
+
+button{
+    background-color: #c9cacc;
+    flex: 1;
+    width: 70px;
+    height: 70px;
+    margin: 5px auto;
+    border-radius: 50%;
+    border: none;  
+}
+
+
+
